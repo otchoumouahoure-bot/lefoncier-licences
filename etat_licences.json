@@ -1,6 +1,6 @@
 {
  "liste": {
-  "version": 1798049058,
+  "version": 1798050831,
   "ordres": {
    "dbbef7148aadada6932d986a2033f251": {
     "fin": "2027-01-09",
@@ -8,7 +8,8 @@
    }
   },
   "emises": [],
-  "exiger": false
+  "exiger": false,
+  "version_min": 0
  },
- "signature": "5c8f0ae43fdd9857fd5eeb03da5cc00a203662cd92f247ee62db89a8f1f7a85eb62f7eb5b5c9f91cf7bd1b32230d8562df592e84ba1e57467f48a30ad55c3b05"
+ "signature": "9726be86b1c00a9634866fc05169c78661100a0466a69ea6926d66fcfa4a4d6ef28e0d52d0b93e5f63ddf645dfc01259963e043dd04be17bc488a38016263a0a"
 }
