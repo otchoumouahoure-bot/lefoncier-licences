@@ -1,6 +1,6 @@
 {
  "liste": {
-  "version": 1798200826,
+  "version": 1798201938,
   "ordres": {
    "dbbef7148aadada6932d986a2033f251": {
     "fin": "2027-01-09",
@@ -15,9 +15,18 @@
     "le": "2026-12-23"
    }
   },
-  "emises": [],
-  "exiger": false,
+  "emises": [
+   "07479f95ada730766bd11a8877d30a91",
+   "5385ed32113588be9c01e1792afa6967",
+   "54522e4143c760f1d2fa239d4aeac109",
+   "5e82e71130099f7196ec8f23fcc246a8",
+   "65f81c13f4dd62391ed034c963988680",
+   "83c3d23996ec09faa665a7bcbf9ac901",
+   "dbbef7148aadada6932d986a2033f251",
+   "fdccc839ed23992953a8b9940726d6f8"
+  ],
+  "exiger": true,
   "version_min": 0
  },
- "signature": "6adeeb112c8da164c925a4f259c3afb59743b1b9d121df42ce65eafdfaf0a2c8360a36238c04bf31e5c5bc0d6da91330d2eea1200c81f560230523988d65460c"
+ "signature": "ec1ac558ca7aadbd332c15227bc31c5dea63bd488828c523393f1ef5927b2550d0151f6157653bd3527239dfd41ece9908859eed2e8e1049a11ffb71181a080a"
 }
